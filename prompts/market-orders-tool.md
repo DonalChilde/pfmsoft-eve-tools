@@ -2,7 +2,7 @@
 
 ## Usage and snapshot limitation
 
-Open [the market-orders tool](../tools/market-orders.html) directly in a modern
+Open [the market-orders tool](../html-tools/market-orders.html) directly in a modern
 browser. Load or fetch a schema, optionally load a names file, choose a language,
 and fetch the region list. Select a region and fetch its orders. Use the names
 pane to retry missing name resolution or save the merged names. Select a scope
@@ -23,7 +23,7 @@ the same snapshot. It rejects missing, invalid or mismatched expiry headers.
 
 - Require an ESI schema before fetching; derive endpoint paths from its
   operation IDs. Import raw OpenAPI or the dereferenced, timestamped format, or
-  fetch the latest schema as in [the market-groups tool](../tools/market-groups.html).
+  fetch the latest schema as in [the market-groups tool](../html-tools/market-groups.html).
 - Fetch region IDs and display region names and IDs for selection.
 - Provide language selection as in the market-groups tool, defaulting to `en`.
 

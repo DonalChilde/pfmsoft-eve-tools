@@ -2,11 +2,19 @@
 
 ## Project Overview
 
-_A description of the project_
+This repository contains two sets of tools developed in parallel, one based on local html files, and one based on python scripts glued together with `just` task runner commands.
+
+### Python
+
+- Scripts that process data obtained through pfmsoft-eve-link, a cli interface for the eve SDE, and eve ESI.
+
+### HTML
+
+- Stand alone html files in `html-tools/` that provide local html frontends to some aspects of eve online.
 
 ## Repository URL
 
-https://github.com/DonalChilde/_PROJECT_NAME_
+https://github.com/DonalChilde/eve-tools
 
 ## Architecture and Key Files
 

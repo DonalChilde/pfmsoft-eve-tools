@@ -11,7 +11,7 @@ create the market groups tool in the dev/tools folder, and keep the look consist
 
 ### Market groups tool
 
-Open [the market groups tool](../tools/market-groups.html) directly in a modern
+Open [the market groups tool](../html-tools/market-groups.html) directly in a modern
 browser. Load a raw OpenAPI schema or a dereferenced, timestamped schema file,
 or fetch the latest schema from ESI. A valid schema is required; its
 compatibility date and market-group operations determine the requests.
@@ -232,7 +232,7 @@ ESI_SCHEMA_CHANGELOG_URL = "https://esi.evetech.net/meta/changelog"
 
 ### Schema browser
 
-Open [the schema browser](../tools/esi-schema.html) directly in a modern browser.
+Open [the schema browser](../html-tools/esi-schema.html) directly in a modern browser.
 Fetching from ESI requires internet access and cross-origin access to ESI; importing
 local files does not. Use **Fetch compatibility dates** in the Compatibility
 dates pane at the top, select a date in ESI data, and fetch its schema. Save dates
