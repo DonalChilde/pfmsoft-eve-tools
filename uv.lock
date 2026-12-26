@@ -11,16 +11,9 @@ exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for 
 exclude-newer-span = "P1W"
 
 [options.exclude-newer-package]
+pfmsoft-eve-auth-manager = false
 pfmsoft-eve-link = false
-
-[[package]]
-name = "aiolimiter"
-version = "1.3.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/26/60/0d16f90083a2f0ae9421d11ad98287f7942414f091ae9ad318389a764f85/aiolimiter-1.3.0.tar.gz", hash = "sha256:7343008c2228e89def7d4ce29ab98ee98822bf5db69018c09c90088929f7c104", size = 10051, upload-time = "2026-09-07T14:40:27.876Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/56/d8/9237b1d29e561bd37ffe9487ea1a4551d2df2902d9b79a6ea6b18e4fcc73/aiolimiter-1.3.0-py3-none-any.whl", hash = "sha256:c0c16c377049fb2e40cc3373770e29c063de32aa25d84e5db168c854da6462b7", size = 6955, upload-time = "2026-09-07T14:40:26.753Z" },
-]
+pfmsoft-eve-sd = false
 
 [[package]]
 name = "annotated-doc"
@@ -198,6 +191,22 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/0a/7c/82c780143c5d443ec171827587540638206668fe73b2529000ff0a0901f8/cryptography-51.0.1-cp39-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:ea75cbfc150a4341ba46e24242031aba4600321941a17b356ee740d9078e1f67", size = 5041309, upload-time = "2026-12-04T04:10:23.097Z" },
     { url = "https://files.pythonhosted.org/packages/01/d2/2a2ba218ba37c393067e62e463357a43f3b15a16bfa13861f8b949a9cbcf/cryptography-51.0.1-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:6fe917cfba469a4a74cb2fd809d8ea31948f6435c3ce188cec79442667ab3490", size = 5231604, upload-time = "2026-12-04T04:10:24.812Z" },
     { url = "https://files.pythonhosted.org/packages/ce/c6/45e5c33ea2d06740f297fb44a351cf9b8d1bc8d633bff45c66716ee7b149/cryptography-51.0.1-cp39-abi3-win_amd64.whl", hash = "sha256:f2fba05f966c2b3e7f04b7978ffaf79c6c857d1535b8345968bd81958ff3f89b", size = 4002915, upload-time = "2026-12-04T04:10:26.556Z" },
+]
+
+[[package]]
+name = "diskcache-oxide"
+version = "0.6.11"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/76/ba/1c21acabe32554d793defcd731e796eeb7ab382b27c7a12eba6b08094f46/diskcache_oxide-0.6.11.tar.gz", hash = "sha256:28e2145c4c67c7753a4b735c361bd8048e9d35ede198e85ac930a79b7fda0973", size = 574913, upload-time = "2026-12-19T04:17:01.006Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/dd/2e/3da763518976f221a1f45e7bf3520ca9b57d134bf996bef5a59ead8f817d/diskcache_oxide-0.6.11-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:854111949fd66854ff211c4bf9cc40183524f49677e1d745749a1828c7507280", size = 2378479, upload-time = "2026-12-19T04:16:49.498Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/ac/785b4b58795379ab7243eec6ab0871fa7d0b32a1e80eb0c183643f06ddbc/diskcache_oxide-0.6.11-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:be3feedef4ecb7d61b68cd7ac5bc7e65f02fa2b58d3fdbaa7bb10c241b837f52", size = 2594522, upload-time = "2026-12-19T04:16:51.284Z" },
+    { url = "https://files.pythonhosted.org/packages/63/35/2baebaa16356d9d80fd7a76f9273d5b838e593f1bafe6f0b0c63ca39970e/diskcache_oxide-0.6.11-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:90a02a5e9f726f0abd9b7c0106237d0aed672ffad178c6891861ae3e5cb086f8", size = 2695662, upload-time = "2026-12-19T04:16:52.449Z" },
+    { url = "https://files.pythonhosted.org/packages/76/30/31f3d55ada81b895cc6cc463bb73f216aed89354037d431a4c17916a331c/diskcache_oxide-0.6.11-cp315-cp315-win_amd64.whl", hash = "sha256:7b509d9d83ba1530c3f68ad71baa394922e5f13fed0460086ef9f02ad04826f3", size = 2445232, upload-time = "2026-12-19T04:16:53.596Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/5e/6f25430a71444c8cda4943fda6c9b3e56819c502f857c75e2998c0242eae/diskcache_oxide-0.6.11-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:28f65c248085981f37fd1bfe4cbe2f415d525623f796d97137604892e89db37b", size = 2373867, upload-time = "2026-12-19T04:16:55.256Z" },
+    { url = "https://files.pythonhosted.org/packages/14/34/82006704a7a90112fa6f1ac831416e2218a118325fab2e8a29926047885a/diskcache_oxide-0.6.11-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:5a42d84f981e13d77a7ac7ebe46289553cbadc26ebb941735a72c348416e5e92", size = 2599697, upload-time = "2026-12-19T04:16:56.674Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/9d/4cd2bb65f0f710e0023adf4ceb5ff88839e375facb3ce53ce5c1b9cf855c/diskcache_oxide-0.6.11-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:305d20538f20592f7aecca8bcee80aef962cf826935ccec087da7ae392b77ce3", size = 2697518, upload-time = "2026-12-19T04:16:58.155Z" },
+    { url = "https://files.pythonhosted.org/packages/c8/04/84c821d0c102e36a93f5225093f39479744ec2e854b579221327d1181180/diskcache_oxide-0.6.11-cp315-cp315t-win_amd64.whl", hash = "sha256:7a00cba0edb769357fd1198b136145a1dccf8596a267420c4bdc8469707cb2cd", size = 2471912, upload-time = "2026-12-19T04:16:59.641Z" },
 ]
 
 [[package]]
@@ -436,26 +445,8 @@ wheels = [
 ]
 
 [[package]]
-name = "pfmsoft-api-request"
-version = "0.1.9"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "aiolimiter" },
-    { name = "httpx2" },
-    { name = "pfmsoft-eve-snippets" },
-    { name = "pydantic" },
-    { name = "pydantic-settings" },
-    { name = "typer" },
-    { name = "whenever" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/01/f6/719ebc96c282e3eecafb87cccd7e4d510902c1fe9681a8649f6cda48ef71/pfmsoft_api_request-0.1.9.tar.gz", hash = "sha256:eb2f35c81080e587b52f161a5a139d93e8fa3f63c7de30fea5d390703cbb9a45", size = 30936, upload-time = "2026-08-29T23:29:20.849Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/6d/310e7d3eb75df4939ef083e5db30b3adaa4a33428eae3036969a100103ed/pfmsoft_api_request-0.1.9-py3-none-any.whl", hash = "sha256:5e91894dc8ea7f3d31911296931b7befa799c41e01dba25a69ba53964aa8d6cb", size = 45992, upload-time = "2026-08-29T23:29:19.624Z" },
-]
-
-[[package]]
 name = "pfmsoft-eve-auth-manager"
-version = "0.5.0"
+version = "0.5.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -469,49 +460,49 @@ dependencies = [
     { name = "typer" },
     { name = "whenever" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/43/fc/5499c383de39a07d346e06403ae8798f331fbe78ceeef2fdd5c3e671cb7f/pfmsoft_eve_auth_manager-0.5.0.tar.gz", hash = "sha256:6aed8f122de6115c5ac1a2d16d80a9119c1889286b0f43cac357d0c9a1b20b7b", size = 69303, upload-time = "2026-12-19T12:54:05.523Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/8a/e02043e891df7e45c4995f535b2158acce010d07c2dfb1413bee014a9571/pfmsoft_eve_auth_manager-0.5.3.tar.gz", hash = "sha256:7720979f6e026fffc494511fa793e1fd449a0ba80e81abddcf459f2c575d2f48", size = 59359, upload-time = "2026-12-22T16:43:48.263Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/78/5256c447c2124638b9a76d9b7a43f2016be09e367ca8c5b1a5c3494dbca4/pfmsoft_eve_auth_manager-0.5.0-py3-none-any.whl", hash = "sha256:e7b680c3b998a56144741d66ae994d3cf153d7f2ad755486a53c7fd75518ed81", size = 87162, upload-time = "2026-12-19T12:54:04.499Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/32/b6b2250a91f2fd7952038e7f2d321e1b6202d87fae85d580e4e23c6cbe54/pfmsoft_eve_auth_manager-0.5.3-py3-none-any.whl", hash = "sha256:251f9bfa015445ae3acc9fbc2b95b65145e18ac70a7497a9a3f39d73d232cc05", size = 84517, upload-time = "2026-12-22T16:43:47.124Z" },
 ]
 
 [[package]]
 name = "pfmsoft-eve-link"
-version = "0.4.10"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "diskcache-oxide" },
     { name = "httpx2" },
     { name = "jinja2" },
     { name = "mdformat" },
     { name = "mdformat-gfm" },
-    { name = "pfmsoft-api-request" },
+    { name = "msgspec" },
     { name = "pfmsoft-eve-auth-manager" },
-    { name = "pfmsoft-eve-snippets" },
-    { name = "pydantic" },
-    { name = "pydantic-settings" },
+    { name = "pfmsoft-eve-sd" },
+    { name = "python-dotenv" },
     { name = "pyyaml" },
     { name = "rich" },
     { name = "typer" },
     { name = "whenever" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f0/07/38d77576b2de276e935bdc585a0c05f2d3d28a6155f7c854a88676285f0f/pfmsoft_eve_link-0.4.10.tar.gz", hash = "sha256:d692db5d266b985c80023dc982a98eaea486cfbec1e18ad46a21e7393c5e926b", size = 45074, upload-time = "2026-09-07T09:54:30.775Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/87/c041e9519737bcdf6d77e38326bd224719ffacb94f52f0cbdfb64bb9d0dd/pfmsoft_eve_link-0.5.0.tar.gz", hash = "sha256:5c274c6ff381a8a54da77ae79ed89d8094f2fd39b4f14855c1c1012edf75450f", size = 122469, upload-time = "2026-12-23T00:44:58.01Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d5/fb/e198044e591f39277266d55eb854276b1b16f3a9590d6973bae173ef7c6a/pfmsoft_eve_link-0.4.10-py3-none-any.whl", hash = "sha256:8a26f34060ea59a4fb2cbc620cd329bbe6a1cc31ab1fcd6983e63c1db7037a8f", size = 76207, upload-time = "2026-09-07T09:54:29.509Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/cf/b586c98673305b405982e035b4585140212d0bde045572a85328b77a4dc9/pfmsoft_eve_link-0.5.0-py3-none-any.whl", hash = "sha256:10f2c42301b7b220455b6fec123d305df5ee0efcd34bc70f9ba681ff8f720368", size = 161859, upload-time = "2026-12-23T00:44:56.579Z" },
 ]
 
 [[package]]
-name = "pfmsoft-eve-snippets"
-version = "0.1.8"
+name = "pfmsoft-eve-sd"
+version = "0.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx2" },
-    { name = "pydantic" },
-    { name = "pyyaml" },
+    { name = "msgspec" },
+    { name = "python-dotenv" },
+    { name = "ruff" },
     { name = "typer" },
-    { name = "whenever" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/24/c0/afb1569e7b883c97328a97d34887a782e47a92b8cd6d86ae49de07dc9c8a/pfmsoft_eve_snippets-0.1.8.tar.gz", hash = "sha256:4b5f460ed783c92388c5289530adf53ed1012837f91074916c728bd203b1ec15", size = 11902, upload-time = "2026-08-10T21:50:39.764Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/eb/ce4aceb422d689e9f3aa607cef0304cf65de5ca56681e02119ca99435198/pfmsoft_eve_sd-0.6.2.tar.gz", hash = "sha256:25f78214d97ce238387a94503bfe197c066def7dc9150cc311ef09c88ae66bb2", size = 78165, upload-time = "2026-12-22T22:16:06.786Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/f4/fe10197155745f84d0680d06dd43018e36e0c675b6205c4332d0dc0d58d2/pfmsoft_eve_snippets-0.1.8-py3-none-any.whl", hash = "sha256:41a00769a02c97e2fc68a269d11246574a393a6c836d74dd9b48496b928c86cd", size = 18413, upload-time = "2026-08-10T21:50:38.685Z" },
+    { url = "https://files.pythonhosted.org/packages/27/c0/a77e6be033f496dd3651f348130fb78eb1881d59f9dd411d29a1c51b0dc1/pfmsoft_eve_sd-0.6.2-py3-none-any.whl", hash = "sha256:0ea137c34242b2f103dbb8e1a4ed629f77bb118098f2981879ff94141ee7c4fc", size = 98126, upload-time = "2026-12-22T22:16:05.431Z" },
 ]
 
 [[package]]
@@ -538,7 +529,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "msgspec", specifier = ">=0.23.0" },
-    { name = "pfmsoft-eve-link", specifier = ">=0.4.10" },
+    { name = "pfmsoft-eve-link", specifier = ">=0.5.0" },
     { name = "rich", specifier = ">=15.0.0" },
     { name = "typer", specifier = ">=0.29.5" },
     { name = "whenever", specifier = ">=0.11.1" },
@@ -625,21 +616,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/82/99/70305ab96334631da7cf3b20de4ea433589a5a022b28b9a3a0cc1c08b435/pydantic_core-2.50.5-cp315-cp315t-win32.whl", hash = "sha256:7c3faea08d44b4a7b57b30f1113e6404e6aa62a4f3489a22359fb27d6003d8b1", size = 2114429, upload-time = "2026-11-19T12:56:08.521Z" },
     { url = "https://files.pythonhosted.org/packages/fc/f2/98c0c74b43877bad2aa16332498626b375ff63d4e5f85c4d09b08d14f861/pydantic_core-2.50.5-cp315-cp315t-win_amd64.whl", hash = "sha256:b2b64d3204f9c33f03ed3111eb754902ea76ca5aa61ab4b2bdf9f767a4a1f279", size = 2251995, upload-time = "2026-11-19T12:56:09.711Z" },
     { url = "https://files.pythonhosted.org/packages/70/17/8ead84e326315b8c99165f3388ccc2b2355a4a2c8bdcba4b9241823dc064/pydantic_core-2.50.5-cp315-cp315t-win_arm64.whl", hash = "sha256:8ba2dcbeea0ab8836e804c54e905075125c702cf78e592d998eecf2764b64144", size = 2185080, upload-time = "2026-11-19T12:56:10.948Z" },
-]
-
-[[package]]
-name = "pydantic-settings"
-version = "2.16.4"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "pydantic" },
-    { name = "python-dotenv" },
-    { name = "typing-extensions" },
-    { name = "typing-inspection" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/5b/4f/bc9ffaa137ad0f0b0391632531e089cb0a6cfc879d7ef3185cfc00af60ab/pydantic_settings-2.16.4.tar.gz", hash = "sha256:673acf91cd87e608bdebb9fe45796ba643714357299f9484642d5601b145b508", size = 318325, upload-time = "2026-12-03T10:49:00.357Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/d3/35/b4540541f66c9bd9508e44e1147af2032a43bed1f279a696c22dfa4e0e4e/pydantic_settings-2.16.4-py3-none-any.whl", hash = "sha256:4847e7bee4579e8cc3c74beb22e462807270811e6aaadb4d07271a481e9daa75", size = 85055, upload-time = "2026-12-03T10:48:59.138Z" },
 ]
 
 [[package]]

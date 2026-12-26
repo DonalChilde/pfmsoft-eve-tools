@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.15"
 dependencies = [
     "msgspec>=0.23.0",
-    "pfmsoft-eve-link>=0.4.10",
+    "pfmsoft-eve-link>=0.5.0",
     "rich>=15.0.0",
     "typer>=0.29.5",
     "whenever>=0.11.1",
@@ -23,6 +23,8 @@ exclude-newer = "1 week"
 # Don't wait for internal package updates.
 [tool.uv.exclude-newer-package]
 pfmsoft-eve-link = false
+pfmsoft-eve-auth-manager = false
+pfmsoft-eve-sd = false
 
 [tool.pytest.ini_options]
 pythonpath = "src"
@@ -48,9 +50,4 @@ docstring-code-format = true
 docstring-code-line-length = 88
 
 [dependency-groups]
-dev = [
-    "pytest>=9.2.0",
-    "pytest-cov>=7.1.0",
-    "ruff>=0.17.8",
-    "ty>=1.5.0",
-]
+dev = ["pytest>=9.2.0", "pytest-cov>=7.1.0", "ruff>=0.17.8", "ty>=1.5.0"]
