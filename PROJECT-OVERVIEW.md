@@ -7,6 +7,7 @@ This repository contains two sets of tools developed in parallel, one based on l
 ### Python
 
 - Scripts that process data obtained through pfmsoft-eve-link, a cli interface for the eve SDE, and eve ESI.
+- some scripts will generate zensical-compatable markdown files for easy display.
 
 ### HTML
 
